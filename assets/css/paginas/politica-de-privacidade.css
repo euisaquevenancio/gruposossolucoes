@@ -1,0 +1,47 @@
+/* Política de Privacidade */
+#politica-de-privacidade {
+    background-color: var(--branco);
+}
+
+#politica-de-privacidade .container {
+    width: 93%;
+    max-width: 1140px;
+    padding: 88px 0 88px 0;
+    margin: 0 auto;
+}
+
+#politica-de-privacidade .container h2 {
+    font-size: 36px;
+    font-weight: normal;
+    color: var(--azul-logotipo);
+}
+
+#politica-de-privacidade .container h3 {
+    color: var(--azul-logotipo);
+}
+
+#politica-de-privacidade .container p {
+    font-size: 18px;
+    color: var(--preto);
+    margin-bottom: 18px;
+}
+
+#politica-de-privacidade .container ul {
+    font-size: 18px;
+    color: var(--preto);
+    padding: 0;
+    list-style: none;
+    margin-bottom: 18px;
+}
+
+/* Responsividade - Política de Privacidade */
+/* <= 768px */
+@media (max-width: 768px) {
+    #politica-de-privacidade .container {
+        display: flex;
+        justify-content: center;
+        width: auto;
+        flex-direction: column;
+        margin: 0 17px;
+    }
+}

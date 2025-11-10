@@ -1,0 +1,146 @@
+/* Contato */
+#contato {
+    background-color: var(--branco);
+}
+
+#contato .container {
+    width: 93%;
+    max-width: 1140px;
+    padding: 88px 0 88px 0;
+    margin: 0 auto;
+}
+
+#contato .container h2 {
+    font-size: 36px;
+    font-weight: normal;
+    color: var(--azul-logotipo);
+}
+
+#contato .container p {
+    font-size: 18px;
+    color: var(--preto);
+    margin-bottom: 18px;
+}
+
+#contato .container p:nth-child(2) {
+    margin-bottom: 45px;
+}
+
+/* Formulário */
+#contato .container form {
+    padding: 29px;
+    margin: auto;
+    border-radius: 10px;
+    border: 1px solid var(--cinza-300);
+    box-shadow: var(--sombra-preto);
+    background-color: var(--branco);
+}
+
+#contato .container form h2 {
+    font-size: 36px;
+    padding-left: 0;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: var(--azul-logotipo);
+}
+
+#contato .container form .col-md-6:nth-child(2),
+#contato .container form .col-md-6:nth-child(4) {
+    padding-left: 0;
+}
+
+#contato .container form .col-md-6:nth-child(3),
+#contato .container form .col-md-6:nth-child(5) {
+    padding-right: 0;
+}
+
+#contato .container form .col-12 {
+    padding: 0;
+}
+
+#contato .container form .form-label {
+    color: var(--preto);
+    font-size: 18px;
+}
+
+#contato .container form .form-control,
+#contato .container form .form-select {
+    padding: 10px 12px;
+    color: var(--preto);
+    font-size: 18px;
+    border: 1px solid var(--cinza-300);
+}
+
+#contato .container form textarea {
+    height: 117px;
+    resize: none;
+}
+
+#contato .container form .form-control::placeholder,
+#contato .container form .form-select::placeholder {
+    color: var(--preto);
+}
+
+#contato .container button {
+    width: 100%;
+    font-size: 18px;
+    padding: 12px;
+    font-weight: bold;
+    color: var(--branco);
+    border: none;
+    border-radius: 10px;
+    background-color: var(--amarelo-logotipo);
+    transition: 0.2s ease-in-out;
+}
+
+#contato .container button:hover {
+    background-color: var(--amarelo-escuro);
+    transform: scale(1.01);
+}
+
+/* Escondendo elementos */
+#contato .container h2,
+#contato .container p,
+#contato .container #formulario-contato {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Responsividade - Contato */
+/* <= 992px */
+@media (max-width: 992px) {
+    #contato .container {
+        padding: 68px 0 68px 0;
+    }
+}
+
+/* <= 768px */
+@media (max-width: 768px) {
+    #contato .container {
+        display: flex;
+        width: auto;
+        margin: 0 17px;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+/* <= 767.98px */
+@media (max-width: 767.98px) {
+    #contato .container form .col-md-6:nth-child(2),
+    #contato .container form .col-md-6:nth-child(4) {
+        padding-right: 0;
+    }
+
+    #contato .container form .col-md-6:nth-child(3),
+    #contato .container form .col-md-6:nth-child(5) {
+        padding-left: 0;
+    }
+}
+
+/* <= 530px */
+@media (max-width: 530px) {
+    #contato .container form {
+        margin: 0 -2%;
+    }
+}

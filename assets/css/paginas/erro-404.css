@@ -1,0 +1,62 @@
+/* Erro 404 */
+#erro-404 {
+    background-color: var(--branco);
+}
+
+#erro-404 .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    width: 93%;
+    max-width: 1140px;
+    padding: 88px 0 88px 0;
+    margin: 0 auto;
+}
+
+#erro-404 .container h2 {
+    font-size: 88px;
+    font-weight: bold;
+    margin: 0;
+    color: var(--azul-logotipo);
+}
+
+#erro-404 .container h3 {
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--preto);
+}
+
+#erro-404 .container p {
+    font-size: 18px;
+    color: var(--preto);
+    margin-bottom: 18px;
+}
+
+#erro-404 .container a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 100px;
+    color: var(--branco);
+    margin-bottom: 18px;
+    padding: 12px 33px;
+    background-color: var(--amarelo-logotipo);
+    transition: 0.2s ease-in-out;
+}
+
+#erro-404 .container a:hover {
+    transform: scale(1.04);
+    background-color: var(--amarelo-escuro);
+}
+
+/* Responsividade - Erro 404 */
+/* <= 768px */
+@media (max-width: 768px) {
+    #erro-404 .container {
+        width: auto;
+        margin: 0 17px;
+    }
+}

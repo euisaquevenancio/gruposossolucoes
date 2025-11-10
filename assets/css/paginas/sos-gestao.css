@@ -1,0 +1,290 @@
+/* Nosso diferencial */
+#nosso-diferencial {
+    background-color: var(--branco);
+}
+
+#nosso-diferencial .container {
+    width: 93%;
+    max-width: 1140px;
+    padding: 88px 0 88px 0;
+    margin: 0 auto;
+}
+
+#nosso-diferencial .container {
+    display: flex;
+}
+
+#nosso-diferencial .container .esquerdo {
+    width: 50%;
+    margin-right: auto;
+}
+
+#nosso-diferencial .container .esquerdo h2 {
+    font-size: 36px;
+    font-weight: normal;
+    color: var(--azul-logotipo);
+}
+
+#nosso-diferencial .container .esquerdo p {
+    font-size: 18px;
+    color: var(--preto);
+    margin-bottom: 18px;
+}
+
+#nosso-diferencial .container .direito {
+    width: 40%;
+    border-radius: 10px;
+}
+
+#nosso-diferencial .container .direito img {
+    width: 100%;
+    height: 337px;
+    border-radius: 4px;
+    border: 4px solid var(--cinza-200);
+}
+
+/* SOS Gestão Principais Funcionalidade */
+#sos-gestao-principais-funcionalidades {
+    background-color: var(--azul-escuro);
+}
+
+#sos-gestao-principais-funcionalidades .container {
+    display: flex;
+    flex-direction: column;
+    width: 93%;
+    max-width: 1140px;
+    padding: 88px 0 88px 0;
+    margin: 0 auto;
+}
+
+#sos-gestao-principais-funcionalidades .container h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 23px;
+    color: var(--branco);
+}
+
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade:nth-child(1),
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade:nth-child(2),
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade:nth-child(3) {
+    margin-bottom: 20px;
+}
+
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade article {
+    height: 100%;
+    padding: 45px 40px;
+    border-radius: 10px;
+    border: 1px solid var(--cinza-300);
+    background-color: var(--branco);
+    box-shadow: var(--sombra-branco);
+    transition: 0.2s ease-in-out;
+}
+
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade article:hover {
+    transform: scale(1.02);
+}
+
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade article h3 {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--azul-logotipo);
+}
+
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade article p {
+    font-size: 18px;
+    color: var(--preto);
+}
+
+/* SOS Gestão Benefícios */
+#sos-gestao-beneficios {
+    background-color: var(--branco);
+}
+
+#sos-gestao-beneficios .container {
+    display: flex;
+    flex-direction: column;
+    width: 93%;
+    max-width: 1140px;
+    padding: 88px 0 88px 0;
+    margin: 0 auto;
+}
+
+#sos-gestao-beneficios .container h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 23px;
+    color: var(--azul-logotipo);
+}
+
+#sos-gestao-beneficios .container p:not(.beneficio p) {
+    font-size: 16px;
+    color: var(--preto);
+    text-align: center;
+    margin: 0;
+}
+
+#sos-gestao-beneficios .container #lista-beneficios .beneficio:nth-child(1),
+#sos-gestao-beneficios .container #lista-beneficios .beneficio:nth-child(2),
+#sos-gestao-beneficios .container #lista-beneficios .beneficio:nth-child(3) {
+    margin-bottom: 20px;
+}
+
+#sos-gestao-beneficios .container #lista-beneficios .beneficio:nth-child(4),
+#sos-gestao-beneficios .container #lista-beneficios .beneficio:nth-child(5) {
+    margin-bottom: 50px;
+}
+
+#sos-gestao-beneficios .container #lista-beneficios .beneficio article {
+    height: 100%;
+    padding: 45px 40px;
+    border-radius: 10px;
+    border: 1px solid var(--cinza-300);
+    background-color: var(--branco);
+    box-shadow: var(--sombra-preto);
+    transition: 0.2s ease-in-out;
+}
+
+#sos-gestao-beneficios .container #lista-beneficios .beneficio article:hover {
+    transform: scale(1.02);
+}
+
+#sos-gestao-beneficios .container #lista-beneficios .beneficio article h3 {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--azul-logotipo);
+}
+
+#sos-gestao-beneficios .container #lista-beneficios .beneficio article p {
+    font-size: 18px;
+    color: var(--preto);
+}
+
+#sos-gestao-beneficios .container a {
+    margin: 20px auto auto auto;
+    border-radius: 100px;
+}
+
+#sos-gestao-beneficios .container a button {
+    width: 300px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 0;
+    border-radius: 100px;
+    color: var(--branco);
+    background-color: var(--amarelo-logotipo);
+    transition: 0.2s ease-in-out;
+}
+
+#sos-gestao-beneficios .container a:hover,
+#sos-gestao-beneficios .container a:hover button {
+    background-color: var(--amarelo-escuro);
+    transform: scale(1.02);
+}
+
+/* Escondendo elementos */
+#nosso-diferencial .container .esquerdo,
+#nosso-diferencial .container .direito,
+#sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade,
+#sos-gestao-beneficios .container #lista-beneficios .beneficio,
+#sos-gestao-principais-funcionalidades .container p:not(.funcionalidade *),
+#sos-gestao-beneficios .container p:not(.beneficio *),
+#sos-gestao-beneficios .container a {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Responsividade - Nosso Diferencial */
+/* <= 992px */
+@media (max-width: 992px) {
+    #nosso-diferencial .container {
+        padding: 68px 0 68px 0;
+    }
+
+    #nosso-diferencial .container {
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    #nosso-diferencial .container .esquerdo,
+    #nosso-diferencial .container .direito {
+        width: 100%;
+    }
+
+    #nosso-diferencial .container .esquerdo button {
+        width: 100%;
+    }
+
+    #nosso-diferencial .container .direito {
+        margin-bottom: 43px;
+    }
+    #nosso-diferencial .container .direito img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* <= 768px */
+@media (max-width: 768px) {
+    #nosso-diferencial .container {
+        display: flex;
+        width: auto;
+        justify-content: center;
+        margin: 0 17px;
+        padding: 48px 0 48px 0;
+    }
+}
+
+/* Responsividade - SOS Gestão Principais Funcionalidades */
+@media (max-width: 1024px) {
+    #sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade {
+        width: 100%;
+    }
+
+    #sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade:nth-child(4) {
+        margin-bottom: 20px;
+    }
+
+    #sos-gestao-principais-funcionalidades .container a {
+        width: 100%;
+    }
+    
+    #sos-gestao-principais-funcionalidades .container a button {
+        width: 100%;
+        padding: 17px 27px;
+    }
+}
+
+/* <= 768px */
+@media (max-width: 768px) {
+    #sos-gestao-principais-funcionalidades .container #lista-principais-funcionalidades .funcionalidade article {
+        padding: 34px 23px;
+    }
+}
+
+/* Responsividade - SOS Gestão Benefícios */
+@media (max-width: 1024px) {
+    #sos-gestao-beneficios .container #lista-beneficios .beneficio {
+        width: 100%;
+    }
+
+    #sos-gestao-beneficios .container #lista-beneficios .beneficio:nth-child(4) {
+        margin-bottom: 20px;
+    }
+
+    #sos-gestao-beneficios .container a {
+        width: 100%;
+    }
+    
+    #sos-gestao-beneficios .container a button {
+        width: 100%;
+        padding: 17px 27px;
+    }
+}
+
+/* <= 768px */
+@media (max-width: 768px) {
+    #sos-gestao-beneficios .container #lista-beneficios .beneficio article {
+        padding: 34px 23px;
+    }
+}

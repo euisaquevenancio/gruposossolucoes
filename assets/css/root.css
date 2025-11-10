@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;600;700&display=swap   0");
+
+:root {
+    /* Tipografia */
+    --fonte-principal: "Dosis", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --tamanho-base-fonte: 16px;
+    --altura-base-linha: 1.45;
+
+    /* Cores principais */
+    --branco: #FFFFFF;
+    --preto: #000000;
+    --azul-logotipo: #353892;
+    --azul-claro: #4549B3; 
+    --amarelo-logotipo: #FDB812;
+    --amarelo-escuro: #EEA909;
+    --azul-escuro: #1A2A42;
+
+    /* Tons de cinza */
+    --cinza-100: #D9D9D9;
+    --cinza-200: #C5C5C5;
+    --cinza-300: #9C9C9C;
+
+    /* Sombras */
+    --sombra-preto: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    --sombra-branco: rgba(255, 255, 255, 0.35) 0px 5px 15px;
+
+    /* Focus */
+    --focus: rgba(21, 156, 228, 0.25);
+}
+
+/* Resetando estilos do navegador e definindo padrões globais */
+html {
+    font-family: var(--fonte-principal);
+    font-size: var(--tamanho-base-fonte);
+    line-height: var(--altura-base-linha);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    color: var(--preto);
+    background-color: var(--branco);
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body,
+main,
+#content {
+    margin: 0;
+    padding: 0;
+    font-family: inherit;
+}
+
+input,
+textarea,
+select,
+button,
+optgroup {
+    font-family: inherit;
+    font-size: 100%;
+    line-height: inherit;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 {
+    font-family: inherit;
+    margin: 0 0 0.5em 0;
+    line-height: 1.15;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 2.25rem;
+}
+
+h2 {
+    font-weight: 600;
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 1.375rem;
+}
+
+h4 {
+    font-weight: 500;
+    font-size: 1.125rem;
+}
+
+h5 {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+h6 {
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+p {
+    margin: 0 0 1em 0;
+    color: var(--cor-texto);
+}
+
+/* Links */
+a {
+    color: var(--primaria);
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--secundaria);
+}
+
+/* Focus */
+a:focus,
+button:focus,
+input:focus {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    :root {
+        --tamanho-base-fonte: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --tamanho-base-fonte: 14px;
+    }
+}

@@ -1,0 +1,281 @@
+/* Navbar de contato */
+#nav-contato {
+    display: flex;
+    height: 70px;
+    color: var(--branco);
+    background-color: var(--azul-escuro);
+}
+
+#nav-contato .container {
+    display: flex;
+    width: 93%;
+    max-width: 1140px;
+    padding: 0;
+    margin: auto;
+}
+
+#nav-contato .container p {
+    margin: 0;
+    font-size: 20px;
+    padding: 12px 0;
+}
+
+#nav-contato .container p:nth-child(1) {
+    margin-right: auto;
+}
+
+#nav-contato .container a {
+    margin-left: 8.5px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+
+#nav-contato .container a:hover {
+    text-decoration: underline;
+}
+
+#nav-contato .container p:nth-child(2) a {
+    padding: 9px 12px;
+    border-radius: 100%;
+    background-color: var(--azul-logotipo);
+    transition: 0.2s ease-in-out;
+}
+
+#nav-contato .container p:nth-child(2) a:hover {
+    background-color: var(--azul-claro);
+}
+
+/* Responsividade - Navbar contato */
+/* <= 768px */
+@media (max-width: 768px) {
+    #nav-contato {
+        display: flex;
+        justify-content: center;
+    }
+
+    #nav-contato .container {
+        width: 95%;
+        margin: 0 17px;
+    }
+    
+    #nav-contato .container p:nth-child(2) a {
+        padding: 6px 9px;
+    }
+}
+
+/* <= 700px */
+@media (max-width: 700px) {
+    #nav-contato .container p:nth-child(1) {
+        display: none;
+    }
+
+    #nav-contato .container p:nth-child(2) {
+        font-size: 18px;
+        margin: auto;
+    }
+
+    #nav-contato .container p:nth-child(2) a {
+        padding: 9px 12px;
+    }
+}
+
+/* <= 291px */
+@media (max-width: 291px) {
+    #nav-contato .container p:nth-child(2) b {
+        display: none;
+    }
+}
+
+/* Navbar principal */
+#nav-principal {
+    display: flex;
+    height: 92px;
+    padding: 16px 0;
+    margin: 0;
+    background-color: var(--branco);
+    box-shadow: var(--sombra-preto);
+}
+
+#nav-principal .container {
+    display: flex;
+    width: 93%;
+    max-width: 1140px;
+    padding: 0;
+    margin: auto;
+}
+
+#nav-principal .container .navbar-brand img {
+    height: 50px;
+}
+
+/* Offcanvas - Sidebar */
+/* Cabeçalho do sidebar */
+#nav-principal .container .offcanvas .offcanvas-header {
+    flex-direction: column;
+    padding: 0;
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-contato {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 70px;
+    color: var(--branco);
+    background-color: var(--azul-escuro);
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-contato p {
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-contato p a {
+    padding: 9px 12px;
+    border-radius: 100%;
+    background-color: var(--azul-logotipo);
+    transition: 0.2s ease-in-out;
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-contato p a:not(:last-of-type) {
+    margin-right: 8.5px;
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-contato p a:hover {
+    background-color: var(--azul-claro);
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-titulo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 92px;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 0 calc(var(--bs-offcanvas-padding-x) * 2);
+    border-bottom: 1px solid var(--cinza-300);
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-titulo i {
+    color: var(--cinza-300);
+    margin-left: auto;
+    transition: 0.2s ease-in-out;
+}
+
+#nav-principal .container .offcanvas .offcanvas-header #offcanvas-titulo i:hover {
+    color: var(--preto);
+    transform: rotate(90deg);
+}
+
+/* Rodapé da sidebar */
+#nav-principal .container .offcanvas .offcanvas-footer {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+    border-top: 1px solid var(--cinza-300);
+    background-color: var(--branco);
+}
+
+#nav-principal .container .offcanvas .offcanvas-footer p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Links da navbar e sidebar */
+#nav-principal .container .navbar-nav {
+    margin-left: auto;
+}
+
+#nav-principal .container .navbar-nav .nav-item {
+    font-size: 18px;
+    margin: 0 16px;
+}
+
+#nav-principal .container .navbar-nav .nav-item .nav-link {
+    padding: 0;
+    color: var(--azul-logotipo);
+    transition: 0.2s ease-in-out;
+}
+
+#nav-principal .container .navbar-nav .nav-item .nav-link.active,
+#nav-principal .container .navbar-nav .nav-item .nav-link:not(.active):hover {
+    font-weight: bold;
+}
+
+#nav-principal .container .navbar-nav .nav-item:nth-child(5) {
+    margin-right: 0;
+}
+
+/* Ícones fixos */
+#icone-topo,
+#icone-whatsapp {
+    z-index: 2;
+    position: fixed;
+    border-radius: 10px;
+    border: 1px solid var(--cinza-300);
+    transition: 0.2s ease-in-out;
+}
+
+/* Ícone para voltar ao topo */
+#icone-topo {
+    display: none;
+    justify-content: center;
+    color: var(--branco);
+    padding-top: 3px;
+    bottom: 80px;
+    right: 10px;
+    background-color: var(--azul-escuro);
+}
+
+#icone-topo,
+#icone-whatsapp img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+#icone-topo i {
+    font-size: 32px;
+}
+
+/* Ícone WhatsApp */
+#icone-whatsapp {
+    bottom: 10px;
+    right: 10px;
+}
+
+#icone-topo:hover,
+#icone-whatsapp:hover {
+    transform: scale(1.04);
+}
+
+/* Responsividade - Navbar principal e sidebar */
+/* <= 991.98px */
+@media (max-width: 991.98px) {
+    #nav-principal .container .offcanvas .offcanvas-footer {
+        display: flex;
+    }
+    
+    #nav-principal .container .navbar-nav .nav-item {
+        margin-bottom: 12px;
+    }
+
+    #nav-principal .container .navbar-nav .nav-item .nav-link {
+        color: var(--preto);
+    }
+}
+
+/* <= 768px */
+@media (max-width: 768px) {
+    #nav-principal {
+        display: flex;
+        justify-content: center;
+    }
+
+    #nav-principal .container {
+        width: 95%;
+        margin: 0 17px;
+    }
+}
